@@ -33,4 +33,18 @@ Finds all possible resonances, returns a 2D array of SetS with format {SetS S0, 
 Applies an isomorphism s to the semigroup.
 ### permute()
 Returns a list of all the semigroups that are isomorphic to the given one.
+### antiPermute ()
+Applies all possible antiisomorphisms to the semigroup returns a list containing all the antiisomorphic semigroups.
+### isotest(  Semigroup B)
+Checks for the existence of an isomorphism or antiisomorphism between the current object and the semigroup B.
+Return value mean: (false , false ) -> isomorphism or antiisomorphism don't exist.(true, true ) -> isomorphism exists. (true, false ) -> antiisomorphism exists.
+### compare ( Semigroup B )
+Checks if two semigroups are the same. Returns 1 if they are equal, 0 otherwise.
+### Semigroup transpose( )
+Transposes the multiplication table.
+### Selector getSelector()
+Builds a Selector from the semigroup table.
+### getExpandedStructureConstant( StructureConstantSet s )
+Performs the S-expansion of a Lie algebra, represented by a StructureConstantSet object, by the current semigroup. s represents the Lie algebra, returns a StructureConstantSetExpanded object, with the result of the expansion.
+
 
