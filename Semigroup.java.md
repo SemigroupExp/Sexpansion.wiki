@@ -7,7 +7,7 @@ Semigroup.java is a class to represent discrete semigroups.
 ### Semigroup(int [][]data)
 Constructs a Semigroup from a 2D Array, the convention is to label the semigroup elements 1,2,3,...n and the 2D Array represents the multiplication table.
 ### Semigroup ( int order)
-Constructs a Semigroup where the only element is the order of the semigroup.
+Constructs a Semigroup of the given order.
 ## Class Methods
 ### toElegantReport()
 Returns the multiplication table as a String.
