@@ -9,7 +9,7 @@ Child Class of StructureConstantSetExpanded to save the result of applying a S-e
 Creates an object able to get the result of this type of expansion followed by a reduction. Where:
 - n the dimension of the original Lie algebra
 - m the order of the semigroup
-- @param zero the zero element
+- zero the zero element
 
 ### StructureConstantSetExpandedReduced( double [][][][][][] data, int zero)
 
