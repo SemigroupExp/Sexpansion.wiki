@@ -13,6 +13,7 @@ Creates an empty object, able to accommodate an expansion of a n-dimensional Lie
 
 We use a 6-dimensional array to save the structure constants. This way, C_{(a, \alpha) (b, \beta)}^{(c,\gamma)} is represented by data[a][\alpha][b ][\beta][c][\gamma].
 
+## Public Methods
 ### get( int a , int b , int c , int d , int e , int f )
 
 Returns  C_{(a , b) (c,d)}^{(e,f)}
