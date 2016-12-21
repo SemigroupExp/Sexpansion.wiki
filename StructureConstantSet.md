@@ -34,4 +34,15 @@ Calculates the Cartan-Killing metric of the Lie algebra
 
 Calculates the adjoint generators and returns a Matrix[] containing the adjoint generators.
 
+### semisimpleAdjointGenerators ()
+
+Calculates the semi simple adjoint Generators. Returns a Matrix[] containing the Semi Simple Adjoing Generators.
+
+### semisimpleAdjointGeneratorsReferences ()
+
+Returns a list with the number of semi simple generators. I.e, generators { 1 , 4 and 6 }.
+
+### maximalAbelianSubalgebra ()
+
+Returns a SetS object containing the maximal abelian subalgebra.
 
